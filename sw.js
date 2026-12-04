@@ -1,7 +1,7 @@
 // オフラインでも開けるようにするための Service Worker。
 // 方針: 画面(HTML)はネット優先・だめなら保存分、その他のファイルは保存分優先。
 // 文章の中身はここを通らない(要約はすべて画面内で計算する)。
-const CACHE = 'digestlens-v1'
+const CACHE = 'digestlens-v2'
 const SCOPE = new URL(self.registration.scope)
 const SHELL = SCOPE.href // 例: https://example.com/ または .../digestlens/
 
